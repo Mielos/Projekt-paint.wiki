@@ -11,6 +11,7 @@ Projekt stworzony na potrzeby przedmiotu Inżynieria Oprogramowania. Celem proje
 
 ## Funkcje programu
 * rysowanie - ołówek, pędzel
+* wybór wielu kolorów
 * rysowanie kształtów - linia, prostokąt, elipsa
 * gumka - ścieranie części obrazu
 * kroplomierz - pobieranie koloru z wybranego miejsca grafiki
