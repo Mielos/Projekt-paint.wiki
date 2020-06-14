@@ -1,5 +1,5 @@
 # Projekt - MyPaint Wiki
-Projekt stworzony na potrzeby przedmiotu Inżynieria Oprogramowania. Celem projektu było stworzenie prostego edytora graficznego podobnego do Painta.
+Projekt stworzony na potrzeby przedmiotu Inżynieria Oprogramowania. Celem projektu było stworzenie prostego edytora graficznego podobnego do Painta - aplikacji desktopowej.
 
 ## Technologia i język programowania
 * C#
